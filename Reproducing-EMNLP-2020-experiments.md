@@ -6,9 +6,9 @@ In creating the AMR3.0 training data, the following hyperparameters were used in
 
 
 ```
-trainMinuteLimit=2200                                         
-devMinuteLimit=200 
+trainMinuteLimit=300                                         
+devMinuteLimit=20 
 threads=40
-memLimit=800G
+memLimit=600G
 
 ```
